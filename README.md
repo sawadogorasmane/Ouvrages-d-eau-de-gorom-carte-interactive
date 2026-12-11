@@ -23,7 +23,7 @@ Carte web interactive des ouvrages d'eau potable de la commune de Gorom-Gorom (p
 - **Filtre des points d'eau** par état de fonctionnement, avec le nombre affiché et le **taux de fonctionnement**.
 - **Recherche** d'une localité ou d'un château d'eau, avec zoom automatique.
 - **Chiffres clés** dans l'en-tête (châteaux d'eau, bornes-fontaines, forages, localités).
-- Choix du fond de carte : sans fond, fond clair (Carto), OpenStreetMap, imagerie satellite (Esri).
+- Choix du fond de carte : sans fond, fond clair (Esri, ouvert par défaut), OpenStreetMap, imagerie satellite (Esri).
 - Géolocalisation, outil de mesure de distances et de surfaces, échelle, bouton « vue d'ensemble ».
 - Lien partageable conservant la position et le zoom.
 - Adaptée aux mobiles (une recommandation d'ouvrir la carte sur ordinateur s'affiche sur petit écran).
