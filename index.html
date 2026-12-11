@@ -235,7 +235,7 @@ var base = {
   sat: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxNativeZoom: 18, maxZoom: 22, attribution: 'Imagerie &copy; Esri'}),
 none: L.layerGroup()
 };
-base.none.addTo(map);
+base.clair.addTo(map);
 
 /* Polygones (sous les points, non interactifs) */
 function polyLayer(data, pane, z, style) {
